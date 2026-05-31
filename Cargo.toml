@@ -1,0 +1,16 @@
+[package]
+name = "gamma_stream"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "gamma_stream"
+path = "src/main.rs"
+
+[[bin]]
+name = "test"
+path = "src/test.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
